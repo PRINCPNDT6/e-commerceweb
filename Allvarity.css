@@ -1,0 +1,115 @@
+ .products {
+  padding: 60px 0;
+  background: #fff;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.products h3 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 50px;
+  position: relative;
+  display: inline-block;
+}
+
+.products h3::after {
+  content: "";
+  position: absolute;
+  width: 60%;
+  height: 3px;
+  background: #c19a6b;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+/* 🔹 Container Grid */
+.products .container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 🔹 Product Box */
+.products .box {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.products .box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* 🔹 Product Image */
+.products .box img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  border-radius: 5px;
+}
+
+.products .box:hover img {
+  transform: scale(1.05);
+}
+
+/* 🔹 Button (below image, center aligned) */
+.products .box button {
+  width: 90%;
+  margin: 15px auto 20px auto;
+  background: #f5f5f5;
+  color: #111;
+  font-size: 17px;
+  font-weight: 500;
+  padding: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.products .box button:hover {
+  background: #c19a6b;
+  color: #fff;
+  border-color: #c19a6b;
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 992px) {
+  .products .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .products .box img {
+    height: 230px;
+  }
+}
+
+@media (max-width: 600px) {
+  .products .container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  .products .box img {
+    height: 180px;
+  }
+  .products .box button {
+    font-size: 15px;
+    padding: 8px 0;
+  }
+}

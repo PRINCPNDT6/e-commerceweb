@@ -1,0 +1,198 @@
+/* 💎 SHOP SECTION  */
+.shop-section {
+  padding: 60px 0;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.shop-section h2 {
+  font-size: 28px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 50px;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.shop-section h2::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 3px;
+  background: #c19a6b;
+  border-radius: 2px;
+}
+
+/* 🛍️ Product Grid */
+.shop-section .product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 🎁 Product Card */
+.shop-section .product-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  text-align: center;
+  position: relative;
+  cursor: pointer;
+  padding-bottom: 15px;
+}
+
+.shop-section .product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* 📸 Product Image */
+.shop-section .product-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.shop-section .product-card:hover img {
+  transform: scale(1.05);
+}
+
+/* 🏷️ Product Name */
+.shop-section .product-card h3 {
+  font-size: 17px;
+  color: #222;
+  font-weight: 500;
+  margin: 12px 0 5px;
+}
+
+/* 💰 Prices */
+.shop-section .product-card .fakePrice {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 14px;
+  margin: 0;
+}
+
+.shop-section .product-card .price {
+  color: #111;
+  font-weight: 600;
+  font-size: 18px;
+  margin: 4px 0;
+}
+
+.shop-section .product-card .discount {
+  color: #c19a6b;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* 🧭 Buttons */
+.shop-section .btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.shop-section .btns button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Buy Now Button */
+.shop-section .buy-btn {
+  background: #000;
+  color: #fff;
+}
+
+.shop-section .buy-btn:hover {
+  background: #c19a6b;
+  color: #fff;
+}
+
+/* Add to Cart Button */
+.shop-section .cart-btn {
+  background: #f2f2f2;
+  color: #000;
+  border: 1px solid #ddd;
+}
+
+.shop-section .cart-btn:hover {
+  background: #c19a6b;
+  color: #fff;
+  border-color: #c19a6b;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 992px) {
+  .shop-section .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .shop-section .product-card img {
+    height: 220px;
+  }
+}
+
+@media (max-width: 600px) {
+  .shop-section .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  .shop-section .product-card img {
+    height: 180px;
+  }
+  .shop-section .btns button {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+}
+
+/* .container-subpage .product1.img{
+  width: 100px;
+  height: 100px;
+} */
+
+.p-b{
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 5px;
+}
+
+.discount{
+  margin-right: 5px;
+}
+
+ 
+#h3-name{
+  text-align: left;
+}
+.p-details {
+  white-space: nowrap;       
+  overflow: hidden;          
+  text-overflow: ellipsis;   
+  display: block;
+  max-width: 100%;            
+  font-size: small;
+  color: #00000085;
+  text-align: left;
+}
+
+ 
